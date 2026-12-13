@@ -1,0 +1,21 @@
+{"cond": "8q L2", "stage": 1, "items": "1q gate", "sigma per run median": 0.0183, "sigma per circuit": [0.0211, 0.0211, 0.034, 0.0232, 0.0159], "median T/thr sigma0": 21.79}
+{"cond": "8q L2", "stage": 2, "items": "2q gate", "sigma per run median": 0.0174, "sigma per circuit": [0.0192, 0.0211, 0.034, 0.0232, 0.0144], "median T/thr sigma0": 21.88}
+{"cond": "8q L2", "stage": 3, "items": "readout", "sigma per run median": 0.0144, "sigma per circuit": [0.0159, 0.0192, 0.0309, 0.0255, 0.0119], "median T/thr sigma0": 10.37}
+{"cond": "8q L2", "stage": 4, "items": "readout asymmetry", "sigma per run median": 0.0144, "sigma per circuit": [0.0144, 0.0211, 0.0309, 0.0255, 0.0131], "median T/thr sigma0": 8.87}
+{"cond": "8q L2", "stage": 5, "items": "T1 T2", "sigma per run median": 0.0144, "sigma per circuit": [0.0144, 0.0211, 0.0281, 0.0232, 0.0119], "median T/thr sigma0": 6.35}
+{"cond": "8q L2", "stage": 6, "items": "static ZZ", "sigma per run median": 0.0138, "sigma per circuit": [0.0131, 0.0192, 0.0309, 0.0232, 0.0119], "median T/thr sigma0": 4.98}
+{"cond": "8q L2", "stage": 7, "items": "initialization", "sigma per run median": 0.0131, "sigma per circuit": [0.0119, 0.0192, 0.0309, 0.0232, 0.0119], "median T/thr sigma0": 3.21}
+{"cond": "8q L4", "stage": 1, "items": "1q gate", "sigma per run median": 0.0192, "sigma per circuit": [0.034, 0.034, 0.0174, 0.0211, 0.0232], "median T/thr sigma0": 14.45}
+{"cond": "8q L4", "stage": 2, "items": "2q gate", "sigma per run median": 0.0183, "sigma per circuit": [0.034, 0.0309, 0.0159, 0.0211, 0.0211], "median T/thr sigma0": 12.46}
+{"cond": "8q L4", "stage": 3, "items": "readout", "sigma per run median": 0.0167, "sigma per circuit": [0.034, 0.0255, 0.0159, 0.0192, 0.0211], "median T/thr sigma0": 6.94}
+{"cond": "8q L4", "stage": 4, "items": "readout asymmetry", "sigma per run median": 0.0174, "sigma per circuit": [0.034, 0.0255, 0.0159, 0.0192, 0.0211], "median T/thr sigma0": 7.61}
+{"cond": "8q L4", "stage": 5, "items": "T1 T2", "sigma per run median": 0.0167, "sigma per circuit": [0.0309, 0.0232, 0.0159, 0.0192, 0.0211], "median T/thr sigma0": 5.9}
+{"cond": "8q L4", "stage": 6, "items": "static ZZ", "sigma per run median": 0.0174, "sigma per circuit": [0.0309, 0.0255, 0.0159, 0.0192, 0.0192], "median T/thr sigma0": 7.43}
+{"cond": "8q L4", "stage": 7, "items": "initialization", "sigma per run median": 0.0159, "sigma per circuit": [0.0281, 0.0232, 0.0159, 0.0192, 0.0192], "median T/thr sigma0": 5.04}
+{"cond": "8q L6", "stage": 1, "items": "1q gate", "sigma per run median": 0.0211, "sigma per circuit": [0.034, 0.0232, 0.0548, 0.0211, 0.0602], "median T/thr sigma0": 21.84}
+{"cond": "8q L6", "stage": 2, "items": "2q gate", "sigma per run median": 0.0192, "sigma per circuit": [0.034, 0.0232, 0.0548, 0.0192, 0.0548], "median T/thr sigma0": 14.07}
+{"cond": "8q L6", "stage": 3, "items": "readout", "sigma per run median": 0.0159, "sigma per circuit": [0.0309, 0.0211, 0.0498, 0.0174, 0.0498], "median T/thr sigma0": 7.9}
+{"cond": "8q L6", "stage": 4, "items": "readout asymmetry", "sigma per run median": 0.0167, "sigma per circuit": [0.0309, 0.0232, 0.0453, 0.0192, 0.0453], "median T/thr sigma0": 8.86}
+{"cond": "8q L6", "stage": 5, "items": "T1 T2", "sigma per run median": 0.0144, "sigma per circuit": [0.0281, 0.0211, 0.0453, 0.0174, 0.0453], "median T/thr sigma0": 4.87}
+{"cond": "8q L6", "stage": 6, "items": "static ZZ", "sigma per run median": 0.0144, "sigma per circuit": [0.0281, 0.0232, 0.0453, 0.0192, 0.0453], "median T/thr sigma0": 5.93}
+{"cond": "8q L6", "stage": 7, "items": "initialization", "sigma per run median": 0.0138, "sigma per circuit": [0.0281, 0.0232, 0.0453, 0.0211, 0.0453], "median T/thr sigma0": 4.4}

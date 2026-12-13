@@ -1,0 +1,49 @@
+{
+ "n": 8,
+ "L": 4,
+ "circuit": 3,
+ "method": "approx",
+ "eps_f": 1e-05,
+ "eps_d": 0.0001,
+ "eps_cov": 0.1,
+ "steps": [
+  "cov"
+ ],
+ "workers": 4,
+ "threads": 2,
+ "prop_threads": 8,
+ "reserve_gb": 2.0,
+ "avail_gb_at_start": 18.333885192871094,
+ "time": {
+  "cov": 3.6561796995811164
+ },
+ "time_total": 3.6561796995811164,
+ "peak_total_gb": 3.6049728393554688,
+ "n_stats": 15,
+ "items": 46,
+ "peak_gb": {
+  "cov": 3.5672225952148438
+ },
+ "products": 71,
+ "mas_stats": 0,
+ "mas_max_passes": 1,
+ "wait_stats": 0,
+ "wait_s": 0,
+ "stats": [
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {}
+ ]
+}
